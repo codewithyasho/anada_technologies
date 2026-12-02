@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --navy-primary: #101B35;
+    --navy-secondary: #172B4D;
+    --teal-primary: #00B8B0;
+    --cyan-secondary: #20C4D8;
+    --bg-white: #FFFFFF;
+    --bg-light: #F4F7FA;
+    --text-primary: #172033;
+    --text-secondary: #687386;
+    --footer-bg: #101827;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: #172033;
+    background-color: #FFFFFF;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}
+
+/* Custom utility classes for enterprise polish */
+.text-gradient-teal {
+  background: linear-gradient(135deg, #00B8B0 0%, #20C4D8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.bg-gradient-teal {
+  background: linear-gradient(135deg, #00B8B0 0%, #20C4D8 100%);
+}
+
+.bg-gradient-navy {
+  background: linear-gradient(135deg, #101B35 0%, #172B4D 100%);
+}
+
+.bg-tech-grid {
+  background-image:
+    linear-gradient(to right, rgba(32, 196, 216, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(32, 196, 216, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Subtle ambient animation for hero gradient */
+@keyframes ambientPulse {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.35;
+  }
+  50% {
+    transform: translate(18px, -14px) scale(1.06);
+    opacity: 0.5;
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-ambient {
+  animation: ambientPulse 10s ease-in-out infinite;
+}
+
+.animate-float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: floatSlow 7s ease-in-out 1.5s infinite;
+}
+
+/* Scroll reveal helper */
+.reveal-hidden {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Hide scrollbars cleanly for horizontal carousels while preserving scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-ambient,
+  .animate-float-slow,
+  .animate-float-delayed {
+    animation: none !important;
+  }
+  .reveal-hidden {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
