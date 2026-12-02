@@ -1,0 +1,1090 @@
+ANADATECH WEBSITE DATA
+
+Website: https://anadatech.com/
+
+
+IMPORTANT EXTRACTION NOTES
+- This file contains page text returned by the indexed public pages available during extraction.
+- Text is organized page by page and preserves the wording as closely as possible.
+- Image alt text is included where the search index exposed it (usually as “Image: ...”).
+- The search index did not expose HTML <title>, meta description, canonical URL, Open Graph tags, robots directives, or all image alt attributes. These are marked NOT EXPOSED rather than guessed.
+- This is not a verified full crawl of every URL on the domain. Pages listed under DISCOVERED BUT NOT FULLY EXTRACTED need a direct HTML crawl or page-by-page retrieval to complete.
+- Some legal/contact details differ between pages (for example, .com and .in support email addresses). They are reproduced as shown on the relevant page and should be verified by the site owner.
+
+============================================================
+PAGE 1 — HOMEPAGE
+URL: https://anadatech.com/
+Indexed page title: AnadaTech — Smart Fintech Infrastructure
+HTML title tag: NOT EXPOSED
+Meta description: NOT EXPOSED
+Canonical URL: NOT EXPOSED
+Open Graph metadata: NOT EXPOSED
+
+HERO
+Powering Bharat Fintech
+AEPS, DMT, BBPS & CMS with same-day settlement, secure APIs & full device support.
+Explore Features
+Contact Sales
+
+API-First Infrastructure
+Clear responses, sandbox testing, realtime monitoring & blazing-fast onboarding.
+View APIs
+Talk to Engineering
+
+Ready-to-Deploy Devices
+POS, Micro ATM, Biometric & printers — pre-provisioned & plug-n-play.
+Browse Products
+Become a Partner
+
+ABOUT ANADATECH
+AnadaTech is building secure, scalable, and smart fintech infrastructure to empower retailers, agents, and enterprises with modern payment and verification services.
+From AEPS and DMT to API-based verifications and pre-configured hardware, we make financial inclusion easier and faster with real-time settlement and bank-grade compliance.
+
+WHY CHOOSE ANADATECH?
+Bank-grade Security
+AES encryption, audited APIs, and strict KYC compliance.
+
+Developer Friendly
+Clean API docs, fast onboarding, and sandbox access.
+
+T+0 Settlement
+Same-day settlement for faster fund availability.
+
+24×7 Uptime Support
+On-call technical support and proactive monitoring.
+
+UNIFIED FINTECH RAILS
+AEPS, DMT, Micro ATM, BBPS, CMS & Indo-Nepal Transfer
+
+Image alt/index text: AEPS
+AEPS
+Aadhaar enabled cash-in/out & balance inquiry.
+
+Image alt/index text: Domestic Money Transfer
+DMT
+Secure domestic remittances with instant payout.
+
+Image alt/index text: Micro ATM
+Micro ATM
+Chip & magstripe transactions with mini-POS devices.
+
+Image alt/index text: BBPS
+BBPS
+Bharat BillPay for multi-category bill payments.
+
+Image alt/index text: CMS Collection
+CMS Collection
+Cash management & collections at retail points.
+
+Image alt/index text: Indo-Nepal Transfer
+Indo-Nepal Transfer
+Compliant cross-border remittances.
+
+VERIFICATION APIS
+Aadhaar, PAN, GST, DL, MCA, ITR & more
+
+Image alt/index text: Aadhaar
+Aadhaar Verification
+Verify identity using Aadhaar number & OTP.
+
+Image alt/index text: PAN
+PAN Verification
+Fetch & verify PAN holder details instantly.
+
+Image alt/index text: GST
+GST Verification
+Check GSTIN validity & filing history.
+
+Image alt/index text: Driving License
+DL Verification
+Verify driving license issuance & details.
+
+Image alt/index text: MCA
+MCA Verification
+Company master data via CIN/DIN.
+
+Image alt/index text: ITR
+ITR Compliance
+Confirm ITR filing status.
+
+PRODUCTS
+POS devices, Mantra MFS 100, CRM software, SaaS, UPI Collection
+
+Image alt/index text: POS Device
+POS Device
+Android-based terminals with biometric & printer.
+
+Image alt/index text: Mantra MFS 100
+Mantra MFS 100
+STQC-certified biometric device for AEPS/KYC.
+
+Image alt/index text: CRM Software
+CRM Software
+Lifecycle management for Nidhi & fintech firms.
+
+Image alt/index text: UPI Collection
+UPI Collection
+Dynamic VPA/QR with auto reconciliation.
+
+Image alt/index text: SaaS Platform
+SaaS Platform
+Hosted, subscription-ready infra for partners.
+
+CALL TO ACTION
+Let’s build smart fintech together.
+Whether you're a fintech, NBFC, or agent network — we have infrastructure built for you.
+Talk to Sales
+Become a Partner
+
+CUSTOMER TESTIMONIALS
+What Our Customers Say
+Real feedback from partners, agents, and enterprises
+
+Rohit Patil
+Retailer – Maharashtra
+“AEPS + DMT uptime is excellent. Settlements are fast and reliable.”
+
+Nisha Mehta
+NBFC Ops – Karnataka
+“Verification APIs cut onboarding by 60%. Great docs and API speed.”
+
+Amit Desai
+Distributor – Gujarat
+“Devices arrived pre-provisioned. Field rollout was smooth.”
+
+Sana Raza
+Fintech PM – Delhi
+“Simple dashboard. Realtime alerts and easy API monitoring.”
+
+Rajeev Sharma
+CMS Agent – MP
+“CMS helped collect EMI at doorsteps. Fast reconciliation too.”
+
+Neha Joshi
+SaaS Reseller – Telangana
+“White-label options helped us scale and retain clients.”
+
+Vikas Kumar
+Agent – Rajasthan
+“BBPS collections improved our walk-in customer traffic.”
+
+Pooja Thakur
+B2B Client – UP
+“We integrated UPI QR in a day. Dynamic VPA generation works well.”
+
+Zaid Sheikh
+API Integrator – Mumbai
+“Clear API responses and real-time status. Easy to test and go live.”
+
+Simran Bhat
+CRM Client – Pune
+“CRM is simple and robust. Staff can manage onboarding without training.”
+
+FOOTER / CONTACT DETAILS SHOWN IN INDEX
+Email: hello@anadatech.com
+Support: support@anadatech.com
+Phone: +91 95451 44446
+Location: Pune, Maharashtra, India
+Company name shown elsewhere: Anada Technologies Private Limited.
+
+============================================================
+PAGE 2 — ABOUT US
+URL: https://anadatech.com/about.html
+Indexed page title: AnadaTech — Smart Fintech Infrastructure
+HTML title tag: NOT EXPOSED
+Meta description: NOT EXPOSED
+Image alt/index text: About Anada Technologies
+
+H1: About Anada Technologies
+Empowering agents, partners, and enterprises with modern, secure fintech infrastructure.
+
+WHO WE ARE
+Founded with the vision of creating a seamless digital financial ecosystem, Anada Technologies provides cutting-edge services like AEPS, DMT, BBPS, CMS, and UPI collections, along with powerful verification APIs.
+With a deep commitment to security, speed, and scalability, we support fintech agents, partner networks, NBFCs, and enterprises across India in delivering inclusive, real-time financial solutions.
+
+OUR CORE VALUES
+Trust
+Bank-grade encryption, audit-ready systems, and compliance built from day one.
+
+Innovation
+From micro-ATM to dynamic UPI, we build what the market needs next.
+
+Reach
+Empowering agents and merchants across Bharat, one API and device at a time.
+
+Support
+Live assistance, transparent onboarding, and 24×7 technical response.
+
+LET’S GROW TOGETHER
+Whether you’re a fintech startup, NBFC, or rural agent network — we’re here to power your journey.
+Become a Partner
+Contact Us
+
+============================================================
+PAGE 3 — SERVICES OVERVIEW
+URL: https://anadatech.com/services.html
+Indexed page title: AnadaTech — Smart Fintech Infrastructure
+HTML title tag: NOT EXPOSED
+Meta description: NOT EXPOSED
+Logo image alt/index text: AnadaTech Logo
+
+H1: Our Fintech Services
+End-to-end solutions for digital payments, verifications, and utility services. Built for scale, reliability, and ease of use.
+
+AEPS (Aadhaar Enabled Payment)
+Withdraw, balance inquiry, and mini-statement using Aadhaar number and biometric.
+
+Domestic Money Transfer
+Send money instantly to any bank account in India with secure DMT APIs.
+
+Micro ATM
+Convert your shop into a mini bank – accept card-based withdrawals and deposits.
+
+CMS Collection
+Cash collection at doorstep with route planning and real-time reconciliation.
+
+Bharat BillPay (BBPS)
+Pay utility bills, EMIs, DTH, gas, and more using our integrated BBPS system.
+
+Prepaid Cards
+Issue physical & virtual cards for payroll, incentive, and expense management.
+
+Travel Booking
+Book bus, flight, and train tickets from a single portal with agent margins.
+
+Hotel Booking
+Book domestic hotels instantly with real-time rates and commission margins.
+
+Indo-Nepal Transfer
+Send money from India to Nepal in minutes with verification and receipts.
+
+Fintech Website Development
+Get custom fintech websites with payment integrations, KYC flows, and dashboards.
+
+Verification APIs
+Instantly verify Aadhaar, PAN, GST, Passport, Voter ID, and more via API.
+
+Android POS Devices
+Smart POS machines with AEPS, Micro ATM, DMT, BBPS and more preloaded.
+
+PARTNER WITH ANADATECH
+Launch your fintech business with our white-labeled, API-powered services. Quick onboarding, 24×7 support, and secure infrastructure.
+Join as Partner
+
+ABOUT / FOOTER TEXT
+AnadaTech is building smart infrastructure for modern fintech — combining payments, verification APIs, and field-ready devices.
+
+============================================================
+PAGE 4 — AEPS
+URL: https://anadatech.com/aeps.html
+Indexed page title: AnadaTech — Smart Fintech Infrastructure
+HTML title tag: NOT EXPOSED
+Meta description: NOT EXPOSED
+
+H1: AEPS – Aadhaar Enabled Payment System
+Cash withdrawal, balance inquiry, and mini statement using Aadhaar authentication—built for agents, retailers, and rural banking access.
+Get Started
+Talk to Sales
+
+WHAT IS AEPS?
+AEPS enables interoperable banking services at retail points using Aadhaar number and biometric authentication. Customers can access their bank account for basic services without a card or passbook.
+
+Services:
+- Cash Withdrawal (CW)
+- Balance Inquiry (BE)
+- Mini Statement (MS)
+- Aadhaar to Aadhaar Fund Transfer (AAFT)*
+*Availability depends on sponsor bank configuration.
+
+WHY ANADA FOR AEPS?
+- T+0 settlement options with clear reconciliation
+- Real-time status, webhooks & alerting
+- STQC-certified biometric support (e.g., Mantra MFS100/110)
+- Role-based access, audit logs & KYB/KYC tooling
+- Simple dashboard + sandbox for testing
+
+HOW AEPS WORKS
+1) Initiate
+Agent selects service (CW/BE/MS) and enters Aadhaar + bank (IIN) / VID.
+
+2) Capture
+Biometric capture via RD-service device (L0/L1 compliance).
+
+3) Authenticate
+Request routed to NPCI switch; bank validates Aadhaar + biometric.
+
+4) Settle
+Transaction result returned; settlement posted to agent ledger.
+
+KEY FEATURES
+Bank-grade Security
+Encrypted APIs, RD-Service integration, device whitelisting, and audit logs.
+
+Realtime Monitoring
+Dashboards, webhooks, and proactive alerts for uptime and success rates.
+
+T+0 Settlement
+Same-day settlement windows and transparent fee statements.
+
+Device Ready
+Supports Mantra MFS100/110 and Android POS/micro-ATM terminals.
+
+Dispute Flows
+Auto-tracking for timeouts, reversals, and chargeback references.
+
+White-Label
+Custom branding, domains, and role hierarchies for networks.
+
+WHO CAN USE AEPS?
+- Registered agents/retailers under a partner network
+- KYB/KYC completed (PAN, Aadhaar, bank proof)
+- Approved device + RD-Service activated
+
+COMPLIANCE
+- Aadhaar authentication via RD-compliant devices
+- NPCI AEPS guidelines & sponsor bank policies
+- Data protection, consent capture & audit trails
+
+SETTLEMENT
+T+0/T+1 options with multiple settlement windows. Detailed MIS and downloadable statements available in the dashboard.
+
+PRICING
+Per-transaction fees with slabs for volume. White-label and enterprise terms available. Contact sales for a custom quote.
+
+AEPS FAQs
+Do customers need a debit card?
+No. AEPS uses Aadhaar number + biometric authentication linked to the bank account.
+
+Which devices are supported?
+STQC-certified scanners (e.g., Mantra MFS100/110) with active RD-Service; Android POS & micro-ATM as applicable.
+
+What happens if the transaction times out?
+We auto-track the final status via reconciliation. Reversals/chargebacks follow bank/NPCI timelines.
+
+Is there a daily limit?
+Limits are set by banks/NPCI and may vary by account and service type.
+
+LAUNCH AEPS WITH ANADA
+Onboard your agents, provision devices, and go live with clear SLAs and support.
+Become a Partner
+Contact Sales
+
+============================================================
+PAGE 5 — DOMESTIC MONEY TRANSFER
+URL: https://anadatech.com/domestic-money-transfer.html
+Indexed page title: AnadaTech — Smart Fintech Infrastructure
+HTML title tag: NOT EXPOSED
+Meta description: NOT EXPOSED
+
+H1: DMT – Domestic Money Transfer
+Send money to any Indian bank account with secure IMPS/NEFT rails, real-time status, and clear settlement—built for agents, distributors, and enterprise partners.
+
+WHAT IS DMT?
+Domestic Money Transfer enables cash-to-bank and wallet-to-bank remittances at retail points or via APIs. Customers can deposit cash with an agent or initiate a payout digitally—funds move to beneficiary bank accounts using NPCI/Bank rails.
+
+- IMPS: Instant bank credit (24×7, subject to bank availability)
+- NEFT: Bank working hours settlement (per bank windows)
+- Account verification (penny drop) & beneficiary management
+- Optional: UPI VPA verification for risk checks
+
+Note: Availability and cut-offs depend on sponsor bank configuration.
+
+WHY ANADA FOR DMT?
+- Clean APIs with webhooks for credit confirmation & failures
+- T+0/T+1 settlement options with MIS and downloadable statements
+- Robust onboarding—KYB/KYC workflows, role-based access, audit logs
+- Real-time monitoring, retry logic & transparent error codes
+- White-label portal & distributor hierarchies
+
+HOW DMT WORKS
+1) Register
+Customer KYC (as required), add beneficiary (name, account, IFSC) and verify.
+
+2) Fund
+Collect cash at agent point or fund via wallet/ledger; start transfer.
+
+3) Transfer
+Process via IMPS/NEFT; get reference (RRN/UCI). Webhook notifies final status.
+
+4) Settle
+Fees, TDS (if any) & commissions applied; settlement posted to ledger.
+
+KEY FEATURES
+Instant/Timed Payouts
+IMPS for near-instant credit; NEFT for scheduled windows—auto-fallback on rails when configured.
+
+Strong Verification
+Account verification (penny drop), IFSC validation, optional VPA checks to reduce failures.
+
+Transparent Status
+RRN/UCI mapping, webhooks, and a clear dispute/refund flow for timeouts and reversals.
+
+Control & Limits
+Configurable per-txn/day limits, velocity checks, and beneficiary caps by role.
+
+Compliance First
+KYB/KYC, AML screening hooks, audit trails, and consent capture built-in.
+
+White-Label Ready
+Custom branding, multi-tier commissions, and distributor/retailer hierarchy.
+
+WHO CAN USE DMT?
+- Registered agents/retailers under an approved partner network
+- Completed KYB/KYC (PAN, Aadhaar, address/bank proof)
+- Wallet/ledger funded and active
+
+COMPLIANCE
+- Sponsor bank policies, NPCI/Banking guidelines
+- AML screening, sanctions checks (where applicable)
+- Data protection, customer consent & audit logging
+
+SETTLEMENT
+T+0/T+1 options with multiple daily windows depending on volume and risk profile. Download detailed MIS and commission statements from the dashboard.
+
+PRICING
+Per-transaction fees with volume-based slabs and optional white-label terms. Contact sales for a tailored quote.
+
+DMT FAQs
+How fast does IMPS credit happen?
+Typically near-instant, subject to bank availability and maintenance windows.
+
+Do I need beneficiary verification?
+Strongly recommended. We support penny-drop verification and IFSC/VPA checks to reduce failures.
+
+What if a transfer fails or times out?
+We auto-reconcile with the bank/NPCI reference (RRN/UCI). Refunds or reversals follow sponsor-bank timelines.
+
+Are there transaction limits?
+Limits depend on sponsor bank, KYC level, and risk profile. Configure per-txn/day caps in your dashboard.
+
+LAUNCH DMT WITH ANADA
+Onboard agents, enable payouts, and go live with clear SLAs, webhooks, and support.
+Become a Partner
+Contact Sales
+
+============================================================
+PAGE 6 — MICRO ATM
+URL: https://anadatech.com/micro-atm.html
+Indexed page title: AnadaTech — Smart Fintech Infrastructure
+HTML title tag: NOT EXPOSED
+Meta description: NOT EXPOSED
+
+H1: Micro ATM – Cash Withdrawal at Retail Points
+Chip & magstripe card withdrawals, balance inquiry, and mini-statement—secure PIN pad entry, real-time status, and clear settlement for agent networks.
+Get Started
+Talk to Sales
+
+WHAT IS MICRO ATM?
+Micro ATM enables card-present banking at last-mile retail points. Customers insert their debit card, enter a secure PIN, and perform cash withdrawal or balance inquiry routed over interoperable card networks through an acquiring bank.
+
+- Cash Withdrawal (CW)
+- Balance Inquiry (BE)
+- Mini Statement (MS) — where enabled
+- Interoperable debit cards; network & issuer coverage per acquirer
+
+Note: Network/issuer support (RuPay/Visa/Mastercard) depends on the acquiring setup.
+
+WHY ANADA FOR MICRO ATM?
+- Stable success rates with proactive monitoring & alerts
+- Clear error codes, reversal tracking & dispute references
+- Device provisioning, firmware updates & health checks
+- Role-based access, agent hierarchy & white-label portal
+- T+0/T+1 settlement options with downloadable MIS
+
+HOW MICRO ATM WORKS
+1) Initiate
+Agent selects service (CW/BE/MS) on terminal and enters amount for withdrawal.
+
+2) Insert & Verify
+Customer inserts card (chip/magstripe) and enters PIN on secure PIN pad.
+
+3) Authorize
+Transaction routed via the acquiring bank and card network; issuer authorizes.
+
+4) Dispense & Settle
+Agent dispenses cash on approval; ledger updates & settlement posted as per cycle.
+
+KEY FEATURES
+Secure PIN Entry
+Encrypted PIN block with secure PIN pad; configurable risk rules & velocity checks.
+
+Interoperable Networks
+Support for multiple card schemes as per acquiring bank configuration.
+
+Realtime Monitoring
+Live dashboards, webhooks, and alerts for success rate, timeouts, and reversals.
+
+Device Lifecycle
+Provisioning, remote updates, terminal binding & device health telemetry.
+
+Dispute Handling
+Clear references for chargebacks, partial reversals, and offline advice reconciliation.
+
+White-Label Ready
+Branding, multi-tier commissions, and distributor/retailer hierarchy support.
+
+SUPPORTED DEVICES
+- Android POS with integrated card reader & PIN pad
+- Dedicated micro-ATM terminals (chip/magstripe support)
+- Optional biometric module for AEPS coexistence on POS*
+*If using combined AEPS + card flows on the same terminal.
+
+TERMINAL PROVISIONING
+- Merchant/agent onboarding & terminal mapping
+- Keys & certificates loaded as per acquirer SOP
+- Remote config, risk rule updates & app versioning
+
+ELIGIBILITY
+- Registered agents/retailers under an approved partner network
+- Completed KYB/KYC (PAN, Aadhaar, address & bank proof)
+- Approved terminal and site readiness (power, connectivity)
+
+COMPLIANCE
+- Acquiring bank & card-scheme operating rules
+- Data protection, consent capture & audit logging
+- Strong operational controls for cash reconciliation
+
+SETTLEMENT
+T+0/T+1 settlement options with multiple windows as per volume and risk profile. Detailed MIS, agent ledger, and commission statements available in the dashboard.
+
+PRICING
+Per-transaction fees and volume slabs with optional white-label terms. Contact sales for a custom quote.
+
+MICRO ATM FAQs
+Which cards are supported?
+Interoperable debit cards. Actual coverage (RuPay/Visa/Mastercard) depends on the acquiring setup and issuer policies.
+
+Is PIN always required?
+Yes, for card-present withdrawals. PIN is captured on a secure PIN pad with encrypted transmission.
+
+What if a transaction fails?
+We provide clear response codes and auto-reconciliation. Reversals/chargebacks follow acquirer & scheme timelines.
+
+Daily/txn limits?
+Limits are set by acquirer/issuer and can vary. Configure per-txn/day caps and velocity rules in your portal.
+
+LAUNCH MICRO ATM WITH ANADA
+Onboard agents, provision terminals, and go live with clear SLAs and support.
+Become a Partner
+Contact Sales
+
+============================================================
+PAGE 7 — CMS COLLECTION
+URL: https://anadatech.com/cms-collection.html
+Indexed page title: AnadaTech — Smart Fintech Infrastructure
+HTML title tag: NOT EXPOSED
+Meta description: NOT EXPOSED
+
+H1: CMS Collection – Doorstep Cash & EMI
+Digitize collections with agent routing, QR/UPI fallback, receipt printing, and real-time reconciliation. Built for NBFCs, MFIs, utilities, and field networks.
+Get Started
+Talk to Sales
+
+WHAT IS CMS COLLECTION?
+CMS (Cash Management Services) Collection enables field agents to collect EMIs, utility dues, deposits, and fees at customer premises or service points. Each collection is tracked with geo-tagging, device ID, payer details, and instant receipt.
+
+- Cash pickup with denomination capture
+- UPI/QR fallback for digital acceptance
+- On-device receipt printing / SMS receipts
+- Geo-tagging, route & visit logs
+
+WHY ANADA FOR CMS?
+- Agent app with offline capture & sync
+- Real-time reconciliation and mismatch flags
+- Role-based approvals & escalations
+- White-label dashboard and multi-branch hierarchy
+- T+0/T+1 settlement and granular MIS
+
+HOW CMS COLLECTION WORKS
+1) Assign & Route
+Back-office assigns customers; agent app shows route, KYC, dues, and reminders.
+
+2) Collect
+Record cash denominations or accept UPI/QR; validate payer ID and amount.
+
+3) Acknowledge
+Print receipt or send SMS; capture geo-tag, timestamp, and device fingerprint.
+
+4) Reconcile
+Auto-post to ledger/MIS; flag mismatches; settle to institution account as per cycle.
+
+KEY FEATURES
+Agent App & Offline Mode
+Capture collections offline with secure local storage; sync when online.
+
+Geo-Tag & Proof
+GPS location, photos (optional), and device ID bind every collection.
+
+Receipts & Notifications
+Thermal printouts, SMS/WhatsApp receipts with QR for verification.
+
+Risk & Limits
+Per-agent carry limits, route caps, and vault/branch handover checkpoints.
+
+Realtime Dashboard
+Live totals, variances, heatmaps, and exception queues with SLAs.
+
+Integrations
+Core/CRM, UPI collection, payout rails, and S3-style doc storage.
+
+WHO CAN USE CMS?
+- NBFCs, MFIs, co-ops, utilities, and large distributors
+- Networks with field agents and route operations
+- KYB/KYC completed; risk policy & SOPs in place
+
+COMPLIANCE
+- AML screening for high-value cash, suspicious patterns
+- Data protection, consent capture, and audit trails
+- SOPs for cash handling, escorts, and vault handover
+
+RECONCILIATION
+Auto-match collections with ledger using payer ID, receipt number, route, and timestamp. Variances are flagged with reason codes and routed to approvers with SLA timers.
+
+- Denomination tally & envelope/packet IDs
+- Branch/vault handover checkpoints with OTP
+- Exception workflows for short/excess & reversals
+
+SETTLEMENT & PRICING
+T+0/T+1 settlements to institution accounts; configurable commission models (per visit, per collection, or % fees). Download MIS, route sheets, and e-receipts from the dashboard.
+Contact sales for volume slabs and white-label terms.
+
+CMS FAQs
+Can agents work offline?
+Yes. Collections are stored securely and synced when back online, with conflict checks.
+
+How do you prevent pilferage?
+Geo-tagging, route caps, per-agent limits, OTP at handover, and reconciliation SLAs reduce risk.
+
+Is UPI supported for CMS?
+Yes. Use dynamic UPI/QR for digital acceptance; receipts reconcile to the same payer record.
+
+Can we integrate our CRM?
+We offer APIs and webhooks for lead/loan/customer sync, and S3-style storage for proof docs.
+
+LAUNCH CMS COLLECTION WITH ANADA
+Enable doorstep collections, digitize receipts, and reconcile in real time with strong controls.
+Become a Partner
+Contact Sales
+
+============================================================
+PAGE 8 — BHARAT BILLPAY / BBPS
+URL: https://anadatech.com/bharat-billpay-bbps.html
+Indexed page title: AnadaTech — Smart Fintech Infrastructure
+HTML title tag: NOT EXPOSED
+Meta description: NOT EXPOSED
+
+H1: Bharat BillPay (BBPS) Services
+Enable utility, DTH, loan, gas, telecom, and credit card bill payments with NPCI’s BBPS platform. Offer agent or API-based collection with instant receipts and reporting.
+
+WHAT IS BBPS?
+Bharat Bill Payment System (BBPS) is an RBI-regulated platform by NPCI enabling interoperable, accessible, and instant bill payments across India. Anada enables biller onboarding and agent networks to offer services with receipts, reconciliation, and APIs.
+
+- 250+ billers across telecom, electricity, water, gas, loans
+- Agent, kiosk, POS, and API workflows supported
+- Real-time confirmation and customer SMS
+- Downloadable reports and commission tracking
+
+WHY CHOOSE ANADA?
+- BBPOU/Bill Aggregator integrations
+- API access for bill fetch and pay
+- White-label portals with role-based access
+- Instant receipts with SMS & WhatsApp
+- Reconciliation, settlements & dashboards
+
+SUPPORTED BILL CATEGORIES
+Electricity & Water
+State electricity boards, private DISCOMs, municipal water boards.
+
+[The indexed result available during extraction ended after this section. Remaining page content was not exposed.]
+
+============================================================
+PAGE 9 — WEBSITE DEVELOPMENT
+URL: https://anadatech.com/website-development.html
+Indexed page title: AnadaTech — Smart Fintech Infrastructure
+HTML title tag: NOT EXPOSED
+Meta description: NOT EXPOSED
+
+H1: Website Development
+Design, build, and launch blazing-fast, SEO-ready websites and web apps. Tailwind UI, modern frameworks, secure backends, and measurable results.
+
+WHAT WE BUILD
+From landing pages to enterprise portals, we craft performant experiences with clean UX and scalable code. Choose a ready theme or go fully custom.
+
+- Corporate & product websites
+- CMS & blog platforms
+- E-commerce & catalog sites
+- Web apps, dashboards & portals
+
+WHY ANADA?
+- Tailwind design system + accessibility (WCAG)
+- SEO, schema, and Core Web Vitals baked-in
+- Secure backends with RBAC & audit trails
+- CI/CD & zero-downtime deployment guidance
+- Ongoing support, analytics, and growth
+
+SERVICES
+UX/UI Design
+User flows, wireframes, hi-fi screens, design tokens, and component libraries.
+
+Frontend Development
+Tailwind, Alpine/React/Vue, animations, accessibility, and responsive layouts.
+
+Backend & APIs
+Laravel/Nest/Node, REST/GraphQL, queues, caching, and integrations.
+
+CMS & Page Builders
+Headless CMS, custom builders, blog engines, roles & permissions.
+
+SEO & Performance
+Meta/OG, schema, sitemaps, CWV, image optimization, and caching.
+
+Maintenance & Support
+SLAs, monitoring, backups, updates, and security hardening.
+
+TECH STACK
+Frontend
+Tailwind, Alpine.js, React/Next.js, Vue/Nuxt, Vite.
+
+Backend
+Laravel, Node/Nest, Livewire, Filament, REST/GraphQL.
+
+Data & Infra
+MySQL/Postgres, Redis, S3/CDN, Docker, Nginx.
+
+Quality
+ESLint/PHPStan, Playwright/Pest, CI/CD & observability.
+
+OUR PROCESS
+1) Discover
+Goals, audience, sitemap, and success metrics.
+
+2) Design
+Wireframes → UI kit → responsive screens.
+
+3) Develop
+Component-first build, API wiring, testing.
+
+4) Launch & Grow
+Deploy, track analytics, iterate with SEO/UX.
+
+FLEXIBLE ENGAGEMENTS
+Starter
+Landing site (up to 5 pages), basic SEO, analytics, and contact form.
+
+Business
+Custom design, CMS/blog, lead forms, integrations, and on-page SEO.
+
+Enterprise
+Role-based portal, workflows, dashboards, SSO, and performance SLAs.
+
+Pricing varies by scope. Get a tailored proposal.
+
+FAQs
+How fast can we go live?
+Marketing sites launch in weeks; portals/apps depend on features and integrations.
+
+Do you handle content & SEO?
+Yes—copy, blog setup, schema, and on-page SEO are part of the engagement.
+
+Can we edit pages later?
+Yes—CMS/Page Builder with roles so your team can update safely.
+
+What about hosting?
+We deploy to your infra (VPS/cloud) or suggest options with CDN & backups.
+
+LET’S BUILD YOUR WEBSITE
+Tell us your goals—lead gen, product launch, or full portal—and we’ll shape the plan.
+Become a Partner
+Contact Sales
+
+============================================================
+PAGE 10 — AADHAAR VERIFICATION
+URL: https://anadatech.com/verify-aadhaar.html
+Indexed page title: AnadaTech — Smart Fintech Infrastructure
+HTML title tag: NOT EXPOSED
+Meta description: NOT EXPOSED
+
+[The available indexed extract exposed the following sections; the page introduction and any preceding content were not returned.]
+
+KEY FEATURES
+OTP eKYC
+Consent-driven OTP verification with configurable timeouts and retries.
+
+Offline XML
+Parse signed XML, validate signatures, and map fields safely.
+
+QR Decode
+Read secure QR to extract UID/VID-masked details with checks.
+
+Masking & VID
+Store masked Aadhaar; accept VID in place of UID wherever possible.
+
+Logs & MIS
+Full audit trails, status analytics, exports, and webhooks for events.
+
+Developer APIs
+REST APIs with auth, idempotency keys, and sandbox for testing.
+
+HOW IT WORKS
+1) Consent
+Collect user consent and choose OTP, XML, or QR flow.
+
+2) Verify
+Trigger OTP or upload XML/scan QR; validate response/signature.
+
+3) Map
+Map required fields (name, DOB, address) with masking rules.
+
+4) Record
+Store masked records and logs; trigger webhooks and MIS.
+
+ELIGIBILITY & COMPLIANCE
+- Consent-first flows with tamper-evident logs
+- Masked Aadhaar storage; accept VID when feasible
+- Role-based access and PII redaction controls
+- Data retention & purge policies configurable
+
+PRICING & THROUGHPUT
+Pricing depends on verification volume, flow type (OTP/XML/QR), and SLA. High-throughput lanes and bulk verification are available.
+Contact sales for slabs and enterprise options.
+
+============================================================
+PAGE 11 — PAN VERIFICATION
+URL: https://anadatech.com/verify-pan.html
+Indexed page title: AnadaTech — Smart Fintech Infrastructure
+HTML title tag: NOT EXPOSED
+Meta description: NOT EXPOSED
+
+[The available indexed extract began part-way through the page.]
+
+USE CASES
+Lending & BNPL
+Risk controls with real-time PAN status & deduplication.
+
+Gig & Payroll
+Validate PAN before payouts, invoices, or reimbursements.
+
+Vendor Onboarding
+Verify supplier PAN and match GST details downstream.
+
+Marketplaces
+Reduce fraud for sellers and high-value buyers with PAN checks.
+
+KEY FEATURES
+Instant Status
+Active/inactive status with category/type where available.
+
+Name / DOB Match
+Exact, partial, and phonetic matching; configurable thresholds.
+
+ePAN OCR
+Parse uploaded ePAN card to extract PAN, name, DOB, father’s name.
+
+Masking & Storage
+Persist only masked PAN and reference tokens for privacy.
+
+Webhooks & Retries
+Async notifications, idempotent keys, and safe retries.
+
+Bulk & MIS
+CSV import, queue processing, dashboards, and exports.
+
+HOW IT WORKS
+1) Consent & Input
+Capture user consent; collect PAN and optional name/DOB.
+
+2) Verify
+Call verification API for status and holder details as permitted.
+
+3) Match
+Apply exact/fuzzy rules for name and DOB match; score results.
+
+4) Record
+Store masked PAN & logs; trigger webhooks; show MIS/exports.
+
+ELIGIBILITY & COMPLIANCE
+- Consent-first flows and audit logs
+- Masking of PAN; strict role-based access
+- Configurable data retention & purge
+- Seamless chaining with Aadhaar, GST, bank-account checks
+
+PRICING & THROUGHPUT
+Pricing depends on volume, match options (name/DOB), and SLA. Dedicated lanes and bulk processing are available.
+Contact sales for slabs and enterprise terms.
+
+PAN VERIFICATION FAQs
+Do you store full PAN?
+We recommend storing only masked PAN and a reference token.
+
+Is name matching exact?
+You can choose exact or fuzzy; thresholds are configurable.
+
+Can I upload ePAN?
+Yes. We extract fields via OCR and validate against verification data.
+
+Bulk verification supported?
+Yes—CSV upload, queue processing, and webhooks for results.
+
+ADD PAN VERIFICATION TO YOUR FLOW
+Plug-and-play APIs, bulk tools, and dashboards to verify PAN with confidence.
+Become a Partner
+Contact Sales
+
+============================================================
+PAGE 12 — PASSPORT VERIFICATION
+URL: https://anadatech.com/verify-passport.html
+Indexed page title: AnadaTech — Smart Fintech Infrastructure
+HTML title tag: NOT EXPOSED
+Meta description: NOT EXPOSED
+
+[The available indexed extract began at the Key Features section.]
+
+KEY FEATURES
+MRZ Parsing
+Read MRZ lines, validate checksums, and extract core fields.
+
+OCR Bio-Page
+High-accuracy OCR for name, number, DOB, expiry, nationality.
+
+ePassport NFC
+Optional BAC/PACE read to fetch DG1/DG2 (where permitted).
+
+Holder Match
+Exact/fuzzy name match and optional selfie face match.
+
+Expiry & Validity
+Check expiry date, issuing country code, and document type.
+
+Audit & Exports
+Logs, webhooks, retries, dashboards, CSV/Excel exports.
+
+HOW IT WORKS
+1) Capture
+Upload bio-page or scan MRZ; optionally tap NFC on ePassport.
+
+2) Parse
+Extract MRZ/OCR fields; validate checksums & formats.
+
+3) Match
+Compare name/DOB/number; optional selfie match and watchlists.
+
+4) Record
+Store masked identifiers, fire webhooks, and show MIS/exports.
+
+ELIGIBILITY & COMPLIANCE
+- Consent-first flows with tamper-evident audit logs
+- Masked storage of passport no.; role-based access
+- Configurable retention/purge, regional data residency
+- Optional sanctions/PEP and AML screening hooks
+
+PRICING & THROUGHPUT
+Pricing depends on volume, OCR/MRZ/NFC options, and SLA. Bulk verification and high-throughput lanes available.
+Contact sales for slabs and enterprise terms.
+
+PASSPORT VERIFICATION FAQs
+Do you support all MRZ formats?
+Yes—TD1/TD2/TD3 (ICAO 9303) with checksum validation.
+
+Is NFC/ePassport required?
+No—NFC is optional; use when an ePassport chip is available.
+
+Do you store full passport number?
+We recommend storing masked number and a reference token only.
+
+Bulk verification supported?
+Yes—CSV uploads, async queues, webhooks, MIS dashboards.
+
+ADD PASSPORT VERIFICATION TO YOUR FLOW
+Plug-and-play APIs, bulk tools, and dashboards to verify passports with confidence.
+Become a Partner
+Contact Sales
+
+============================================================
+PAGE 13 — REFUND & CANCELLATION POLICY
+URL: https://anadatech.com/refunds.html
+Indexed page title: AnadaTech — Smart Fintech Infrastructure
+HTML title tag: NOT EXPOSED
+Meta description: NOT EXPOSED
+
+H1: Refund & Cancellation Policy
+Know our policy on cancellations, failed transactions, and refunds.
+
+At Anada Technologies, we prioritize transparency and fairness in our dealings. This Refund & Cancellation Policy outlines the conditions under which refunds may be issued and transactions may be canceled.
+
+1. DIGITAL SERVICES & APIs
+All digital services (e.g., AEPS, DMT, BBPS, Micro ATM, API integrations) are non-refundable once delivered or credited. These are prepaid and consumable services. Any issues must be reported within 24 hours for investigation.
+
+2. FAILED TRANSACTIONS
+- In case of a failed transaction, the amount will automatically be reversed to your original payment method within 5–7 business days.
+- If the reversal is not reflected, please raise a support ticket at support@anadatech.in.
+
+3. CANCELLATION POLICY
+Services once activated (e.g., KYC APIs, POS registration, onboarding) cannot be canceled or transferred. Device-based services (like Micro ATM) are non-cancellable once dispatched or activated.
+
+4. DEVICE REFUNDS
+- Refunds on POS/Micro ATM devices are applicable only if the product is damaged during shipping and reported within 48 hours.
+- No refunds will be issued once the device is activated or linked to your ID.
+
+5. SUBSCRIPTION PLANS
+Subscriptions (monthly/yearly) are non-refundable once activated. You may cancel auto-renewal from your account settings before the next billing cycle.
+
+6. HOW TO REQUEST A REFUND
+If you believe you are eligible for a refund, please email us at support@anadatech.in with your order ID, transaction reference, and reason for the refund. All requests are reviewed within 72 hours.
+
+7. POLICY UPDATES
+This policy may be revised at any time without notice. Updates will be posted on this page. Continued use of our services implies acceptance of the revised terms.
+
+============================================================
+DISCOVERED URLS — NOT FULLY EXTRACTED IN THIS FILE
+The following pages were linked or indexed as AnadaTech pages, but their full body text was not available in the search extracts used for this file. They should be crawled individually before treating this file as a complete site archive.
+
+Company / navigation:
+- https://anadatech.com/partner.html
+- https://anadatech.com/media.html
+- https://anadatech.com/contact.html
+
+Fintech services:
+- https://anadatech.com/indo-nepal-transfer.html
+- https://anadatech.com/prepaid-card.html
+- https://anadatech.com/travel-booking.html
+- https://anadatech.com/hotel-booking.html
+- https://anadatech.com/salary-management-and-vendor-payout-solutions.html
+
+Verification pages (URL paths discovered from site navigation/links; full page text not retrieved here):
+- PAN: https://anadatech.com/verify-pan.html (partial extract included above)
+- Aadhaar: https://anadatech.com/verify-aadhaar.html (partial extract included above)
+- Passport: https://anadatech.com/verify-passport.html (partial extract included above)
+- Other verification pages for GST, Driving Licence, Voter ID, TAN, DIN and MCA may be linked from the verification navigation; exact URL paths and page text require verification.
+
+Product pages:
+- Android POS devices
+- Mantra MFS 100
+- Thermal printer
+- Fintech website
+- UPI collection
+- Nidhi CRM
+- BaaS / SaaS platform
+(Individual product-page URLs and complete text were not exposed in the retrieved extracts.)
+
+Legal pages:
+- https://anadatech.com/privacy.html
+- https://anadatech.com/terms.html
+- https://anadatech.com/cookies.html
+- https://anadatech.com/refunds.html (included above)
+
+============================================================
+SEO DATA CHECKLIST — NOT EXPOSED BY THE INDEXED TEXT
+For every URL, the following technical SEO fields still need direct HTML access:
+- Exact HTML <title>
+- Meta description
+- Canonical link
+- Meta robots
+- Open Graph title, description, image and URL
+- Twitter card metadata
+- H1/H2/H3 hierarchy validation against the rendered page
+- All image alt attributes (the index only surfaced some image labels)
+- Structured data / JSON-LD
+- Sitemap inclusion and last-modified date
+- Internal links and anchor text
+
+END OF DOCUMENT
